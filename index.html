@@ -81,7 +81,7 @@
   .stat{background:#fff; border:1.5px solid var(--line); border-radius:12px; padding:14px 8px; text-align:center;}
   .stat b{display:block; font-size:28px; color:var(--amber-dark);}
   .stat span{font-size:13px; color:var(--ink-soft);}
-  .chart-row{display:grid; grid-template-columns:130px 1fr 44px; gap:10px; align-items:center; margin:9px 0; font-size:14px;}
+  .chart-row{display:grid; grid-template-columns:180px 1fr 44px; gap:10px; align-items:center; margin:9px 0; font-size:14px;}
   .chart-row .nm{font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
   .chart-row .pct{text-align:right; font-weight:600; color:var(--amber-dark);}
   /* ---- manage ---- */
@@ -98,7 +98,8 @@
   #TESTOUT{display:none; white-space:pre-wrap; word-break:break-word;}
   @media (max-width:420px){
     .summary-grid{grid-template-columns:repeat(3,1fr);}
-    .chart-row{grid-template-columns:96px 1fr 40px;}
+    .chart-row{grid-template-columns:120px 1fr 40px;}
+    .chart-row .nm{white-space:normal; line-height:1.35;}
     .flashcard{min-height:260px;}
   }
   b,strong{font-weight:600}
